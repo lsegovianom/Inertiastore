@@ -1,0 +1,2 @@
+# Inertiastore
+Curso Laravel
